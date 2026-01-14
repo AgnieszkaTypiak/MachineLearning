@@ -1,0 +1,3 @@
+item_id,title,price,currency,condition,buying_options,item_url
+v1|275041313921|0,Lego 40477,44.99,USD,New,"['FIXED_PRICE', 'BEST_OFFER']",https://www.ebay.com/itm/275041313921?_skw=LEGO+%5B%274047443213549%27%5D&hash=item4009bd6481:g:g4MAAOSw93Bhn9bb
+v1|205500594494|0,"LEGO 40477 80,000 won",128.0,USD,New,['FIXED_PRICE'],https://www.ebay.com/itm/205500594494?_skw=LEGO+%5B%274047443213549%27%5D&hash=item2fd8ca393e:g:0AcAAeSwNEBoLZsX

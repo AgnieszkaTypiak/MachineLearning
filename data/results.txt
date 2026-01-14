@@ -1,0 +1,26 @@
+
+===========================
+Results summary for the model: Random Forest
+Training Set Evaluation:
+MAE: 0.39
+MSE: 0.30
+R2: 0.71
+
+Test Set Evaluation:
+MAE: 0.49
+MSE: 0.47
+R2: 0.57
+===========================
+
+===========================
+Results summary for the model: XGBoost
+Training Set Evaluation:
+MAE: 0.39
+MSE: 0.29
+R2: 0.72
+
+Test Set Evaluation:
+MAE: 0.44
+MSE: 0.39
+R2: 0.64
+===========================

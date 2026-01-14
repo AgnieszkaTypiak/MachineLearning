@@ -1,0 +1,3 @@
+item_id,title,price,currency,condition,buying_options,item_url
+v1|116100388028|0,LEGO Salt and Pepper Shaker Set Item 852214 Retired 2002 1x1 Brick Black & White,6.79,USD,Used,['FIXED_PRICE'],https://www.ebay.com/itm/116100388028?_skw=LEGO+%5B%27852214%27%5D&hash=item1b081f54bc:g:Nm0AAOSwhvJl8GBp
+v1|256457630228|0,Lego 852766,25.0,USD,New,"['FIXED_PRICE', 'BEST_OFFER']",https://www.ebay.com/itm/256457630228?_skw=LEGO+%5B%27852214%27%5D&hash=item3bb610e214:g:ct4AAOSwX3pmAQ3f
